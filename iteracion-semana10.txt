@@ -1,0 +1,13 @@
+Las dos tareas que realizaría primero son:
+
+1. Registrar una incidencia.
+2. Recibir una alerta en Telegram cuando se registre un nuevo reporte.
+
+Estas tareas son las más importantes porque permiten comenzar a recopilar información y avisar de inmediato al equipo encargado para que pueda hacer seguimiento oportunamente.
+
+Para mí, una tarea está terminada cuando:
+
+- Funciona correctamente.
+- Fue probada y no presenta errores.
+- Quedó registrada en Git.
+- Se subió cprrectamente al moodle y aparece el "envuado para calificar".

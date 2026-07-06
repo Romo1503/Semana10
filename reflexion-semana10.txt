@@ -1,0 +1,16 @@
+Trabajar con metodologías ágiles hace que todo sea más llevadero. Básicamente te ayuda 
+a partir del trabajo en pedacitos y a saber qué es lo urgente primero. Así el equipo avanza 
+paso a paso, sin enredos, y si algo sale mal se puede corregir sobre la marcha sin que se 
+dañe todo el proyecto. 
+
+Las herramientas de automatización como n8n quitan de encima esas tareas repetitivas que 
+quitan tiempo. Eso deja espacio para lo importante y además te ayuda a llevar mejor el 
+control de lo que se va haciendo día a día. 
+
+Y con Telegram la comunicación fluye más fácil. Se pueden mandar avisos rápidos, todo el 
+mundo se entera al momento y nadie se queda por fuera. 
+
+Entre todo eso, la coordinación y la participación de la gente se vuelve más organizada. 
+Queda registro de lo que se hizo, todo es más transparente y se ve claro quién hizo qué. 
+Al final, con estas herramientas el equipo trabaja mejor: más eficiente, más responsable y 
+todos jalando para el mismo lado para cumplir lo que se propuso.
